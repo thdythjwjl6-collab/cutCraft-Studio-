@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">كادر</string>
+    <string name="app_tagline">استوديو مونتاج سينمائي احترافي بدون علامة مائية</string>
+    <string name="cd_app_logo">شعار تطبيق كادر</string>
+    <string name="cd_play_pause">تشغيل أو إيقاف مؤقت</string>
+    <string name="cd_step_backward">إطار للخلف</string>
+    <string name="cd_step_forward">إطار للأمام</string>
+    <string name="cd_undo">تراجع</string>
+    <string name="cd_redo">إعادة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_export">تصدير الفيديو</string>
+    <string name="cd_add_keyframe">إضافة أو إزالة إطار مفتاحي</string>
+    <string name="cd_toggle_grid">إظهار أو إخفاء شبكة التكوين</string>
+    <string name="cd_toggle_snap">تفعيل أو تعطيل الالتصاق المغناطيسي</string>
+    <string name="cd_toggle_loop">تكرار التشغيل</string>
+    <string name="cd_fullscreen">ملء الشاشة</string>
+    <string name="cd_delete_project">حذف المشروع</string>
+    <string name="cd_duplicate_project">نسخ المشروع</string>
+    <string name="cd_search">بحث في المشاريع</string>
+    <string name="cd_record_voice">تسجيل تعليق صوتي</string>
+</resources>

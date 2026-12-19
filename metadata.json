@@ -1,0 +1,6 @@
+{
+  "name": "كادر",
+  "description": "محرر فيديو سينمائي احترافي متعدد المسارات مع تدرج لوني متقدم، إطارات مفتاحية، منحنيات سرعة، مزج صوتي وتصدير حتى 4K بدون علامة مائية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
